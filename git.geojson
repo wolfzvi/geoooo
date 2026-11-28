@@ -15461,10 +15461,10 @@
     "type": "Feature",
     "geometry": {
        "type": "Point",
-       "coordinates":  [ -0.167574,51.485736 ]
+       "coordinates":  [ -0.167002,51.485928 ]
     },
     "properties": {
-    "road":"Grove Cottages",
+    "road":"Cottage Grove",
     "place":"Kensington and Chelsea",
     "clusterid":2288
     }
@@ -18860,7 +18860,7 @@
        "coordinates":  [ -0.186096,51.51118 ]
     },
     "properties": {
-    "road":"Queensborough Terrace",
+    "road":"Inverness Terrace",
     "place":"City of Westminster",
     "clusterid":2571
     }
@@ -26625,7 +26625,7 @@
     },
     "properties": {
     "road":"Redchurch Street",
-    "place":"Tower Hamlets",
+    "place":"Hackney",
     "clusterid":3218
     }
   },
@@ -26637,7 +26637,7 @@
     },
     "properties": {
     "road":"Redchurch Street",
-    "place":"Tower Hamlets",
+    "place":"Hackney",
     "clusterid":3219
     }
   },
@@ -27383,18 +27383,6 @@
     "road":"Brook Drive",
     "place":"Lambeth",
     "clusterid":3281
-    }
-  },
-  {
-    "type": "Feature",
-    "geometry": {
-       "type": "Point",
-       "coordinates":  [ -0.110784,51.495066 ]
-    },
-    "properties": {
-    "road":"Kennington Road",
-    "place":"Lambeth",
-    "clusterid":3282
     }
   },
   {
@@ -34361,18 +34349,6 @@
     "type": "Feature",
     "geometry": {
        "type": "Point",
-       "coordinates":  [ -0.153648,51.530283 ]
-    },
-    "properties": {
-    "road":"Regent's Park Perimeter",
-    "place":"Westminster / Camden",
-    "clusterid":3863
-    }
-  },
-  {
-    "type": "Feature",
-    "geometry": {
-       "type": "Point",
        "coordinates":  [ -0.131953,51.521005 ]
     },
     "properties": {
@@ -36473,18 +36449,6 @@
     "type": "Feature",
     "geometry": {
        "type": "Point",
-       "coordinates":  [ -0.140477,1.524092 ]
-    },
-    "properties": {
-    "road":"Fitzroy Street",
-    "place":"Camden",
-    "clusterid":4039
-    }
-  },
-  {
-    "type": "Feature",
-    "geometry": {
-       "type": "Point",
        "coordinates":  [ -0.127765,51.521676 ]
     },
     "properties": {
@@ -36587,6 +36551,5886 @@
     "road":"The Church Plain Car Park",
     "place":"Loddon",
     "clusterid":4048
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.100811,51.518679 ]
+    },
+    "properties": {
+    "road":"Smithfield Car Park",
+    "place":"City of London",
+    "clusterid":4049
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.173021,51.461411 ]
+    },
+    "properties": {
+    "road":"Strathblaine Road",
+    "place":"Wandsworth",
+    "clusterid":4050
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.011136,51.376447 ]
+    },
+    "properties": {
+    "road":"Station Approach",
+    "place":"Bromley",
+    "clusterid":4051
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.144603,51.50924 ]
+    },
+    "properties": {
+    "road":"Berkeley Square",
+    "place":"City of Westminster",
+    "clusterid":4052
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.148683,51.516205 ]
+    },
+    "properties": {
+    "road":"Welbeck Street",
+    "place":"City of Westminster",
+    "clusterid":4053
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.293312,50.698532 ]
+    },
+    "properties": {
+    "road":"Church Litten Car Park",
+    "place":"Isle of Wight",
+    "clusterid":4054
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -4.258724,55.866389 ]
+    },
+    "properties": {
+    "road":"Hill Street",
+    "place":"Glasgow",
+    "clusterid":4055
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -4.299722,55.874546 ]
+    },
+    "properties": {
+    "road":"Highburgh Road",
+    "place":"Glasgow",
+    "clusterid":4056
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.704985,52.48833 ]
+    },
+    "properties": {
+    "road":"Victoria Place",
+    "place":"Corby",
+    "clusterid":4057
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.700917,52.486262 ]
+    },
+    "properties": {
+    "road":"Town Centre Gateway Car Park",
+    "place":"Corby",
+    "clusterid":4058
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.513518,52.404806 ]
+    },
+    "properties": {
+    "road":"Warwick Road",
+    "place":"Coventry",
+    "clusterid":4059
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.413303,51.37389 ]
+    },
+    "properties": {
+    "road":"Station Avenue",
+    "place":"Walton-on-Thames",
+    "clusterid":4060
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.15334,51.520672 ]
+    },
+    "properties": {
+    "road":"Paddington Street",
+    "place":"City of Westminster",
+    "clusterid":4061
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.175248,51.517004 ]
+    },
+    "properties": {
+    "road":"Winsland Street",
+    "place":"City of Westminster",
+    "clusterid":4062
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.179638,51.517342 ]
+    },
+    "properties": {
+    "road":"Eastbourne Terrace",
+    "place":"City of Westminster",
+    "clusterid":4063
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.580578,50.855208 ]
+    },
+    "properties": {
+    "road":"Harold Place",
+    "place":"Hastings",
+    "clusterid":4064
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.003512,51.541647 ]
+    },
+    "properties": {
+    "road":"Broadway",
+    "place":"Newham",
+    "clusterid":4065
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.318897,51.574896 ]
+    },
+    "properties": {
+    "road":"Northwick Park Hospital",
+    "place":"Brent",
+    "clusterid":4066
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.798065,51.214102 ]
+    },
+    "properties": {
+    "road":"Central Car Park",
+    "place":"Farnham",
+    "clusterid":4067
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.140423,51.47969 ]
+    },
+    "properties": {
+    "road":"Sleaford Street",
+    "place":"Wandsworth",
+    "clusterid":4068
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 1.126372,51.370914 ]
+    },
+    "properties": {
+    "road":"Beach Street",
+    "place":"Herne Bay",
+    "clusterid":4069
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.402269962,50.90218309 ]
+    },
+    "properties": {
+    "road":"Strand",
+    "place":"Southampton",
+    "clusterid":4070
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.087859,51.531243 ]
+    },
+    "properties": {
+    "road":"Evelyn Walk",
+    "place":"Hackney",
+    "clusterid":4071
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 1.15076,52.058751 ]
+    },
+    "properties": {
+    "road":"High Street",
+    "place":"Ipswich",
+    "clusterid":4072
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.1800697558,52.33133227 ]
+    },
+    "properties": {
+    "road":"Huntingdon Multi-Storey Car Park",
+    "place":"Huntingdon ",
+    "clusterid":4073
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.15398,50.82655 ]
+    },
+    "properties": {
+    "road":"Norfolk Road",
+    "place":"Brighton",
+    "clusterid":4074
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.030516,51.521256 ]
+    },
+    "properties": {
+    "road":"Wager Street",
+    "place":"Tower Hamlets",
+    "clusterid":4075
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.119705,51.530233 ]
+    },
+    "properties": {
+    "road":"Wicklow Street",
+    "place":"Camden",
+    "clusterid":4076
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.119136,51.530092 ]
+    },
+    "properties": {
+    "road":"Leeke Street",
+    "place":"Camden",
+    "clusterid":4077
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.135616,50.836042 ]
+    },
+    "properties": {
+    "road":"Warleigh Road",
+    "place":"Brighton",
+    "clusterid":4078
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.170907,51.486832 ]
+    },
+    "properties": {
+    "road":"Manresa Road",
+    "place":"Kensington and Chelsea",
+    "clusterid":4079
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -4.305956,55.877191 ]
+    },
+    "properties": {
+    "road":"Prince Albert Road",
+    "place":"Glasgow",
+    "clusterid":4080
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.168967,51.518792 ]
+    },
+    "properties": {
+    "road":"St. Michael's Street",
+    "place":"City of Westminster",
+    "clusterid":4081
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.745312,51.275559 ]
+    },
+    "properties": {
+    "road":"Peabody Road Car Park",
+    "place":"Farnborough",
+    "clusterid":4082
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.3993007746,51.57827927 ]
+    },
+    "properties": {
+    "road":"Field End Road",
+    "place":"Eastcote",
+    "clusterid":4083
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.085327,51.2631 ]
+    },
+    "properties": {
+    "road":"Red Lion Lane",
+    "place":"Basingstoke",
+    "clusterid":4084
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 13.236611,43.518627 ]
+    },
+    "properties": {
+    "road":"Corso Giacomo Matteotti",
+    "place":"Jesi",
+    "clusterid":4085
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.099894,51.492715 ]
+    },
+    "properties": {
+    "road":"Wollastan Close",
+    "place":"Southwark",
+    "clusterid":4086
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 13.230453,43.519009 ]
+    },
+    "properties": {
+    "road":"Viale Felice Cavallotti",
+    "place":"Jesi",
+    "clusterid":4087
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 13.229998,43.519178 ]
+    },
+    "properties": {
+    "road":"Viale Felice Cavallotti",
+    "place":"Jesi",
+    "clusterid":4088
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.54151,51.514158 ]
+    },
+    "properties": {
+    "road":"Bristol Parkway",
+    "place":"Bristol",
+    "clusterid":4089
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.557376,53.801615 ]
+    },
+    "properties": {
+    "road":"Woodhouse Square",
+    "place":"Leeds",
+    "clusterid":4090
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 6.13244,49.612833 ]
+    },
+    "properties": {
+    "road":"Rue Du Nord",
+    "place":"Ville-Haute",
+    "clusterid":4091
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.167139,51.497465 ]
+    },
+    "properties": {
+    "road":"Yeoman's Row",
+    "place":"Kensington and Chelsea",
+    "clusterid":4092
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.154137,51.46571 ]
+    },
+    "properties": {
+    "road":"Rush Hill Road",
+    "place":"Wandsworth",
+    "clusterid":4093
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.143103,51.486158 ]
+    },
+    "properties": {
+    "road":"Telford Terrace",
+    "place":"City of Westminster",
+    "clusterid":4094
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 1.024106,51.358094 ]
+    },
+    "properties": {
+    "road":"Middle Wall Car Park",
+    "place":"Whitstable",
+    "clusterid":4095
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.027782,51.539762 ]
+    },
+    "properties": {
+    "road":"St Marks Gate",
+    "place":"Tower Hamlets",
+    "clusterid":4096
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.174048,51.482714 ]
+    },
+    "properties": {
+    "road":"Beaufort Street (Permit)",
+    "place":"Kensington and Chelsea",
+    "clusterid":4097
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.609462,51.484637 ]
+    },
+    "properties": {
+    "road":"River St Car Park",
+    "place":"Windsor",
+    "clusterid":4098
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -3.77721889,55.67400752 ]
+    },
+    "properties": {
+    "road":"N Vennel",
+    "place":"Lanark",
+    "clusterid":4099
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 24.938435,60.16581 ]
+    },
+    "properties": {
+    "road":"Annankatu",
+    "place":"Helsinki",
+    "clusterid":4100
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 24.942904,60.166423 ]
+    },
+    "properties": {
+    "road":"Bulevardi",
+    "place":"Helsinki",
+    "clusterid":4101
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.111667,50.822202 ]
+    },
+    "properties": {
+    "road":"Maresfield Road",
+    "place":"Brighton & Hove",
+    "clusterid":4102
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.179311,50.832805 ]
+    },
+    "properties": {
+    "road":"St Patrick's Rd",
+    "place":"Brighton & Hove",
+    "clusterid":4103
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.504534,51.480351 ]
+    },
+    "properties": {
+    "road":"Byron Place Car Park",
+    "place":"Bristol",
+    "clusterid":4104
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.468112,51.493839 ]
+    },
+    "properties": {
+    "road":"Willowherb Road",
+    "place":"Bristol",
+    "clusterid":4105
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.50619,51.462129 ]
+    },
+    "properties": {
+    "road":"Bank Road Car Park",
+    "place":"Bristol",
+    "clusterid":4106
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.511594,51.463384 ]
+    },
+    "properties": {
+    "road":"Boulton's Road Car Park",
+    "place":"Bristol",
+    "clusterid":4107
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.511175,51.462468 ]
+    },
+    "properties": {
+    "road":"South Road Car Park",
+    "place":"Bristol",
+    "clusterid":4108
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.535792,51.515542 ]
+    },
+    "properties": {
+    "road":"Parkway North",
+    "place":"Bristol",
+    "clusterid":4109
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.410576,51.540134 ]
+    },
+    "properties": {
+    "road":"Yate Centre Car Park",
+    "place":"Bristol",
+    "clusterid":4110
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.06253337391,51.49715237 ]
+    },
+    "properties": {
+    "road":"Tranton Road",
+    "place":"Bristol",
+    "clusterid":4111
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -4.268232,55.858536 ]
+    },
+    "properties": {
+    "road":"Balaclava Street",
+    "place":"Glasgow",
+    "clusterid":4112
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.2045747323,51.51898653 ]
+    },
+    "properties": {
+    "road":"All Saints Road (Permit)",
+    "place":"Kensington and Chelsea",
+    "clusterid":4113
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.367301,50.810854 ]
+    },
+    "properties": {
+    "road":"The Steyne",
+    "place":"Worthing",
+    "clusterid":4114
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.006251,51.499005 ]
+    },
+    "properties": {
+    "road":"O2 Arena",
+    "place":"Greenwich",
+    "clusterid":4115
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.272162,50.832792 ]
+    },
+    "properties": {
+    "road":"Tarmount Lane Car Park",
+    "place":"Shoreham-by-Sea",
+    "clusterid":4116
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.266609,51.132202 ]
+    },
+    "properties": {
+    "road":"Crescent Road",
+    "place":"Tunbridge Wells",
+    "clusterid":4117
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 151.213334,-33.870387 ]
+    },
+    "properties": {
+    "road":"Prince Albert Road",
+    "place":"Sydney",
+    "clusterid":4118
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 151.211163,-33.868044 ]
+    },
+    "properties": {
+    "road":"Phillip Street",
+    "place":"Sydney",
+    "clusterid":4119
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 151.207449,-33.861182 ]
+    },
+    "properties": {
+    "road":"Harrington Street",
+    "place":"Sydney",
+    "clusterid":4120
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 151.212649,-33.861353 ]
+    },
+    "properties": {
+    "road":"Macquarie Street",
+    "place":"Sydney",
+    "clusterid":4121
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 151.205613,-33.871594 ]
+    },
+    "properties": {
+    "road":"Clarence Street",
+    "place":"Sydney",
+    "clusterid":4122
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 151.203882,-33.872858 ]
+    },
+    "properties": {
+    "road":"Sussex Street",
+    "place":"Sydney",
+    "clusterid":4123
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 151.20794,-33.875814 ]
+    },
+    "properties": {
+    "road":"Pitt Street",
+    "place":"Sydney",
+    "clusterid":4124
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 151.213383,-33.878296 ]
+    },
+    "properties": {
+    "road":"Pelican Street",
+    "place":"Sydney",
+    "clusterid":4125
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 151.210486,-33.88271 ]
+    },
+    "properties": {
+    "road":"Commonwealth Street",
+    "place":"Sydney",
+    "clusterid":4126
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 151.210105,-33.879902 ]
+    },
+    "properties": {
+    "road":"Foster Street",
+    "place":"Sydney",
+    "clusterid":4127
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 151.198747,-33.88151 ]
+    },
+    "properties": {
+    "road":"Mary Ann Street",
+    "place":"Sydney",
+    "clusterid":4128
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 151.199996,-33.886716 ]
+    },
+    "properties": {
+    "road":"Balfour Street",
+    "place":"Sydney",
+    "clusterid":4129
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 151.17816,-33.888661 ]
+    },
+    "properties": {
+    "road":"Church Street",
+    "place":"Sydney",
+    "clusterid":4130
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 151.173631,-33.899016 ]
+    },
+    "properties": {
+    "road":"Simmons Street",
+    "place":"Sydney",
+    "clusterid":4131
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.000656,51.485728 ]
+    },
+    "properties": {
+    "road":"Hoskins Street",
+    "place":"Greenwich",
+    "clusterid":4132
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.222345,51.504761 ]
+    },
+    "properties": {
+    "road":"Uxbridge Road",
+    "place":"Hammersmith and Fulham\n",
+    "clusterid":4133
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -3.390073,51.945933 ]
+    },
+    "properties": {
+    "road":"Y Gaer",
+    "place":"Brecon",
+    "clusterid":4134
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.197133,53.036151 ]
+    },
+    "properties": {
+    "road":"Tesco Car Park",
+    "place":"Hucknall",
+    "clusterid":4135
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 1.402116,51.226997 ]
+    },
+    "properties": {
+    "road":"Car Park",
+    "place":"Deal",
+    "clusterid":4136
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.9695859,56.4592908 ]
+    },
+    "properties": {
+    "road":"Whitehall Street",
+    "place":"Dundee",
+    "clusterid":4137
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.523577904,50.68213241 ]
+    },
+    "properties": {
+    "road":"Brookside",
+    "place":"Freshwater",
+    "clusterid":4138
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.523929,50.681538 ]
+    },
+    "properties": {
+    "road":"Moa Place Car Park",
+    "place":"Freshwater",
+    "clusterid":4139
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.51061,50.670502 ]
+    },
+    "properties": {
+    "road":"Freshwater Bay",
+    "place":"Freshwater",
+    "clusterid":4140
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.299255,50.761654 ]
+    },
+    "properties": {
+    "road":"Car Park",
+    "place":"Cowes",
+    "clusterid":4141
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.298206,50.76483 ]
+    },
+    "properties": {
+    "road":"The Parade",
+    "place":"Cowes",
+    "clusterid":4142
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.294645,50.700031 ]
+    },
+    "properties": {
+    "road":"High Street",
+    "place":"Newport",
+    "clusterid":4143
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.01213519825,50.87395055 ]
+    },
+    "properties": {
+    "road":"East Street Car Park",
+    "place":"Lewes",
+    "clusterid":4144
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.142549,50.824985 ]
+    },
+    "properties": {
+    "road":"Church Road",
+    "place":"Brighton & Hove",
+    "clusterid":4145
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.141549,50.824962 ]
+    },
+    "properties": {
+    "road":"Springs Garden",
+    "place":"Brighton & Hove",
+    "clusterid":4146
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.122798,51.600695 ]
+    },
+    "properties": {
+    "road":"Car Park",
+    "place":"Wallingford",
+    "clusterid":4147
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.141354,50.820364 ]
+    },
+    "properties": {
+    "road":"Black Lion Street",
+    "place":"Brighton & Hove",
+    "clusterid":4148
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.184692,50.826255 ]
+    },
+    "properties": {
+    "road":"Westbourne Villas",
+    "place":"Brighton & Hove",
+    "clusterid":4149
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.082448,53.970454 ]
+    },
+    "properties": {
+    "road":"York Hospital",
+    "place":"York",
+    "clusterid":4150
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.297281,50.700206 ]
+    },
+    "properties": {
+    "road":"Lugley Street Car Park",
+    "place":"Newport",
+    "clusterid":4151
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.798228,51.071423 ]
+    },
+    "properties": {
+    "road":"Market Car Park",
+    "place":"Salisbury",
+    "clusterid":4152
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.48087,51.547746 ]
+    },
+    "properties": {
+    "road":"High Street",
+    "place":"Uxbridge",
+    "clusterid":4153
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.12545,51.439617 ]
+    },
+    "properties": {
+    "road":"Cricklade Avenue",
+    "place":"Lambeth",
+    "clusterid":4154
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.35199,50.967947 ]
+    },
+    "properties": {
+    "road":"Market Street",
+    "place":"Eastleigh",
+    "clusterid":4155
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.20671,51.497289 ]
+    },
+    "properties": {
+    "road":"Holland Road",
+    "place":"Kensington and Chelsea",
+    "clusterid":4156
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.725285,50.734604 ]
+    },
+    "properties": {
+    "road":"Penny Way Car Park",
+    "place":"Christchurch",
+    "clusterid":4157
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.292534,50.700881 ]
+    },
+    "properties": {
+    "road":"Quay Street",
+    "place":"Newport",
+    "clusterid":4158
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.206877,51.51344 ]
+    },
+    "properties": {
+    "road":"Arundel Gardens",
+    "place":"Kensington and Chelsea",
+    "clusterid":4159
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.126779,51.463043 ]
+    },
+    "properties": {
+    "road":"Ferndale Road",
+    "place":"Lambeth",
+    "clusterid":4160
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.092689,51.514532 ]
+    },
+    "properties": {
+    "road":"Lawrence Lane",
+    "place":"City of London",
+    "clusterid":4161
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.111225,51.457631 ]
+    },
+    "properties": {
+    "road":"Rattray Road",
+    "place":"Lambeth",
+    "clusterid":4162
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.203863,51.508622 ]
+    },
+    "properties": {
+    "road":"Ladbroke Road",
+    "place":"Kensington and Chelsea",
+    "clusterid":4163
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.189572,51.49284 ]
+    },
+    "properties": {
+    "road":"Courtfield Gardens",
+    "place":"Kensington and Chelsea",
+    "clusterid":4164
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.165186,51.429246 ]
+    },
+    "properties": {
+    "road":"Totterdown Street",
+    "place":"Wandsworth",
+    "clusterid":4165
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.096888,51.52329 ]
+    },
+    "properties": {
+    "road":"Baltic Street West",
+    "place":"Islington",
+    "clusterid":4166
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.141864,50.834134 ]
+    },
+    "properties": {
+    "road":"Argyle Road",
+    "place":"Brighton & Hove",
+    "clusterid":4167
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.216428,51.506681 ]
+    },
+    "properties": {
+    "road":"Queensdale Crescent",
+    "place":"Hammersmith and Fulham",
+    "clusterid":4168
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.200519,51.482558 ]
+    },
+    "properties": {
+    "road":"Tournay Road",
+    "place":"Hammersmith and Fulham",
+    "clusterid":4169
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.75862,51.291426 ]
+    },
+    "properties": {
+    "road":"Asda Car Park",
+    "place":"Farnborough",
+    "clusterid":4170
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.756057,51.296432 ]
+    },
+    "properties": {
+    "road":"Farnborough Train Station",
+    "place":"Farnborough",
+    "clusterid":4171
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.213832,51.518206 ]
+    },
+    "properties": {
+    "road":"Oxford Gardens",
+    "place":"Kensington and Chelsea",
+    "clusterid":4172
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.295966,50.700493 ]
+    },
+    "properties": {
+    "road":"Lugley Street",
+    "place":"Newport",
+    "clusterid":4173
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.408207,50.902975 ]
+    },
+    "properties": {
+    "road":"Harbour Parade",
+    "place":"Southampton",
+    "clusterid":4174
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.20392,51.495726 ]
+    },
+    "properties": {
+    "road":"Warwick Road",
+    "place":"Kensington and Chelsea",
+    "clusterid":4175
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.594409,51.525613 ]
+    },
+    "properties": {
+    "road":"Car Park",
+    "place":"Bristol",
+    "clusterid":4176
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.119304,51.52704 ]
+    },
+    "properties": {
+    "road":"Sidmouth Street",
+    "place":"Camden",
+    "clusterid":4177
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.22646,51.519921 ]
+    },
+    "properties": {
+    "road":"Bracewell Road",
+    "place":"Kensington and Chelsea",
+    "clusterid":4178
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.969911,51.457262 ]
+    },
+    "properties": {
+    "road":"Valpy Street ",
+    "place":"Reading",
+    "clusterid":4179
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.471135,51.732875 ]
+    },
+    "properties": {
+    "road":"Bellmead",
+    "place":"Chelmsford",
+    "clusterid":4180
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.471748,51.734542 ]
+    },
+    "properties": {
+    "road":"Market Road",
+    "place":"Chelmsford",
+    "clusterid":4181
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.244309,52.024038 ]
+    },
+    "properties": {
+    "road":"Common Car Park",
+    "place":"Saffron Walden ",
+    "clusterid":4182
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.896771,51.88963 ]
+    },
+    "properties": {
+    "road":"High Street",
+    "place":"Colchester",
+    "clusterid":4183
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.899341,51.889697 ]
+    },
+    "properties": {
+    "road":"High Street",
+    "place":"Colchester",
+    "clusterid":4184
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.90143,51.889766 ]
+    },
+    "properties": {
+    "road":"High Street",
+    "place":"Colchester",
+    "clusterid":4185
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.708014,52.245701 ]
+    },
+    "properties": {
+    "road":"Car Park",
+    "place":"Bury St Edmunds",
+    "clusterid":4186
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 1.600215,52.146924 ]
+    },
+    "properties": {
+    "road":"Car Park",
+    "place":"Aldeburgh",
+    "clusterid":4187
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 1.321589,51.939495 ]
+    },
+    "properties": {
+    "road":"Car Park",
+    "place":"Felixstowe",
+    "clusterid":4188
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.711426,51.535941 ]
+    },
+    "properties": {
+    "road":"Clarence Road Car Park",
+    "place":"Southend-on-Sea",
+    "clusterid":4189
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.213747,51.502729 ]
+    },
+    "properties": {
+    "road":"Lower Addison Gardens",
+    "place":"Kensington and Chelsea",
+    "clusterid":4190
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.232415,51.409316 ]
+    },
+    "properties": {
+    "road":"Waitrose Car Park",
+    "place":"Merton",
+    "clusterid":4191
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.213747,51.504142 ]
+    },
+    "properties": {
+    "road":"Upper Addison Gardens",
+    "place":"Kensington and Chelsea",
+    "clusterid":4192
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.197611,51.499967 ]
+    },
+    "properties": {
+    "road":"Phillimore Walk",
+    "place":"Kensington and Chelsea",
+    "clusterid":4193
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.464633,51.735872 ]
+    },
+    "properties": {
+    "road":"Fairfield Road Car Park",
+    "place":"Chelmsford",
+    "clusterid":4194
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.695318,51.54132 ]
+    },
+    "properties": {
+    "road":"Ceylon Road",
+    "place":"Southend-on-Sea",
+    "clusterid":4195
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.725799,51.531893 ]
+    },
+    "properties": {
+    "road":"Fairheads Green Car Park",
+    "place":"Southend-on-Sea",
+    "clusterid":4196
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.7301890872,51.53131961 ]
+    },
+    "properties": {
+    "road":"Eastern Esplanade Car Park",
+    "place":"Southend-on-Sea",
+    "clusterid":4197
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.716229,51.536621 ]
+    },
+    "properties": {
+    "road":"Tylers Avenue Car Park",
+    "place":"Southend-on-Sea",
+    "clusterid":4198
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.716219,51.536733 ]
+    },
+    "properties": {
+    "road":"Tylers Avenue Car Park",
+    "place":"Southend-on-Sea",
+    "clusterid":4199
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.71486,51.5388 ]
+    },
+    "properties": {
+    "road":"Warrior Square Car Park",
+    "place":"Southend-on-Sea",
+    "clusterid":4200
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.675726,51.537273 ]
+    },
+    "properties": {
+    "road":"Chalkwell Esplanade",
+    "place":"Southend-on-Sea",
+    "clusterid":4201
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.708204,51.540131 ]
+    },
+    "properties": {
+    "road":"Gordon Road",
+    "place":"Southend-on-Sea",
+    "clusterid":4202
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.709466,51.539154 ]
+    },
+    "properties": {
+    "road":"Napier Avenue",
+    "place":"Southend-on-Sea",
+    "clusterid":4203
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.697024,51.534326 ]
+    },
+    "properties": {
+    "road":"Western Esplanade ",
+    "place":"Southend-on-Sea",
+    "clusterid":4204
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.696379777,51.53438521 ]
+    },
+    "properties": {
+    "road":"Western Esplanade ",
+    "place":"Southend-on-Sea",
+    "clusterid":4205
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.695329,51.534636 ]
+    },
+    "properties": {
+    "road":"Western Esplanade ",
+    "place":"Southend-on-Sea",
+    "clusterid":4206
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.201215,51.514877 ]
+    },
+    "properties": {
+    "road":"Lonsdale Road",
+    "place":"Kensington and Chelsea",
+    "clusterid":4207
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.150281,50.821959 ]
+    },
+    "properties": {
+    "road":"Regency Square",
+    "place":"Brighton & Hove",
+    "clusterid":4208
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.15037,50.823145 ]
+    },
+    "properties": {
+    "road":"Regency Square",
+    "place":"Brighton & Hove",
+    "clusterid":4209
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.356814,51.379927 ]
+    },
+    "properties": {
+    "road":"South Parade",
+    "place":"Bath",
+    "clusterid":4210
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.366583,51.384254 ]
+    },
+    "properties": {
+    "road":"Car Park",
+    "place":"Bath",
+    "clusterid":4211
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.363134,51.383169 ]
+    },
+    "properties": {
+    "road":"Queen Square",
+    "place":"Bath",
+    "clusterid":4212
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.389856,51.393027 ]
+    },
+    "properties": {
+    "road":"Hospital Car Park",
+    "place":"Bath",
+    "clusterid":4213
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.613382,51.706247 ]
+    },
+    "properties": {
+    "road":"Staryard Car Park",
+    "place":"Chesham",
+    "clusterid":4214
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.538017,50.688955 ]
+    },
+    "properties": {
+    "road":"Long Stay Car Park",
+    "place":"Colwell",
+    "clusterid":4215
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.139612,51.455352 ]
+    },
+    "properties": {
+    "road":"Hambalt Road",
+    "place":"Lambeth",
+    "clusterid":4216
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.179771,51.483813 ]
+    },
+    "properties": {
+    "road":"Gertrude Street",
+    "place":"Kensington and Chelsea\n",
+    "clusterid":4217
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.210627,51.520452 ]
+    },
+    "properties": {
+    "road":"St Lawrence Terrace",
+    "place":"Kensington and Chelsea\n",
+    "clusterid":4218
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.147282,50.829098 ]
+    },
+    "properties": {
+    "road":"Clifton Road",
+    "place":"Brighton & Hove",
+    "clusterid":4219
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.49936,50.705728 ]
+    },
+    "properties": {
+    "road":"St James' Square",
+    "place":"Yarmouth",
+    "clusterid":4220
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.360806,51.384637 ]
+    },
+    "properties": {
+    "road":"Broad Street Car Park",
+    "place":"Bath",
+    "clusterid":4221
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.533059,51.399887 ]
+    },
+    "properties": {
+    "road":"Car Park",
+    "place":"Chatham",
+    "clusterid":4222
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.399763,50.89782 ]
+    },
+    "properties": {
+    "road":"Queens Terrace",
+    "place":"Southampton",
+    "clusterid":4223
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.403991,50.9014 ]
+    },
+    "properties": {
+    "road":"High Street",
+    "place":"Southampton",
+    "clusterid":4224
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.4005,50.901833 ]
+    },
+    "properties": {
+    "road":"East Street",
+    "place":"Southampton",
+    "clusterid":4225
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -3.536441,50.727137 ]
+    },
+    "properties": {
+    "road":"Bystock Terrace Car Park",
+    "place":"Exeter",
+    "clusterid":4226
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -3.520821,50.725894 ]
+    },
+    "properties": {
+    "road":"Triangle Car Park",
+    "place":"Exeter",
+    "clusterid":4227
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -3.520234,50.725177 ]
+    },
+    "properties": {
+    "road":"Triangle Car Park",
+    "place":"Exeter",
+    "clusterid":4228
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -3.520111,50.72484 ]
+    },
+    "properties": {
+    "road":"Triangle Car Park",
+    "place":"Exeter",
+    "clusterid":4229
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.193031,50.832485 ]
+    },
+    "properties": {
+    "road":"Amesbury Crescent",
+    "place":"Brighton & Hove",
+    "clusterid":4230
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.18805,50.833546 ]
+    },
+    "properties": {
+    "road":"Reynolds Road",
+    "place":"Brighton & Hove",
+    "clusterid":4231
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.145263,50.829577 ]
+    },
+    "properties": {
+    "road":"W Hill Street",
+    "place":"Brighton & Hove",
+    "clusterid":4232
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.095251,50.971345 ]
+    },
+    "properties": {
+    "road":"Luxford Field Car Park",
+    "place":"Uckfield",
+    "clusterid":4233
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.094148,50.970471 ]
+    },
+    "properties": {
+    "road":"Tesco Car Park",
+    "place":"Uckfield",
+    "clusterid":4234
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.841679,50.720421 ]
+    },
+    "properties": {
+    "road":"Overstrand Car Park",
+    "place":"Boscombe",
+    "clusterid":4235
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.34559,53.144625 ]
+    },
+    "properties": {
+    "road":"Scarbrough Esplanade",
+    "place":"Skegness",
+    "clusterid":4236
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.468669,51.728212 ]
+    },
+    "properties": {
+    "road":"Moulsham Street Car Park",
+    "place":"Chelmsford",
+    "clusterid":4237
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -3.562495,50.435107 ]
+    },
+    "properties": {
+    "road":"Queen's Road",
+    "place":"Paignton",
+    "clusterid":4238
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -4.513235,55.83817 ]
+    },
+    "properties": {
+    "road":"Collier Street Car Park",
+    "place":"Johnstone",
+    "clusterid":4239
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -4.362153,55.875097 ]
+    },
+    "properties": {
+    "road":"Car Park",
+    "place":"Braehead",
+    "clusterid":4240
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -4.362906,55.874707 ]
+    },
+    "properties": {
+    "road":"Car Park",
+    "place":"Braehead",
+    "clusterid":4241
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.194795,51.493263 ]
+    },
+    "properties": {
+    "road":"Nevern Place",
+    "place":"Kensington and Chelsea",
+    "clusterid":4242
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.200871,51.494373 ]
+    },
+    "properties": {
+    "road":"Pembroke Road",
+    "place":"Kensington and Chelsea",
+    "clusterid":4243
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.16798,51.487987 ]
+    },
+    "properties": {
+    "road":"Chelsea Manor Street",
+    "place":"Kensington and Chelsea",
+    "clusterid":4244
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.551537,51.587688 ]
+    },
+    "properties": {
+    "road":"Tesco Car Park",
+    "place":"Gerrards Cross",
+    "clusterid":4245
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 1.02602,51.36288 ]
+    },
+    "properties": {
+    "road":"Whitstable Harbour",
+    "place":"Whitstable",
+    "clusterid":4246
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 1.025925,51.363002 ]
+    },
+    "properties": {
+    "road":"Whitstable Harbour",
+    "place":"Whitstable",
+    "clusterid":4247
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.109781,51.495099 ]
+    },
+    "properties": {
+    "road":"Brook Drive",
+    "place":"Lambeth",
+    "clusterid":4248
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.324568,51.478605 ]
+    },
+    "properties": {
+    "road":"Cart Lane",
+    "place":"Grays",
+    "clusterid":4249
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.4773924758,51.73085291 ]
+    },
+    "properties": {
+    "road":"Meadows Surface Car Park",
+    "place":"Chelmsford",
+    "clusterid":4250
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.139191,51.537872 ]
+    },
+    "properties": {
+    "road":"Pratt Street",
+    "place":"Camden",
+    "clusterid":4251
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.211067,51.511319 ]
+    },
+    "properties": {
+    "road":"Portland Road",
+    "place":"Kensington and Chelsea\n",
+    "clusterid":4252
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.153656,50.843045 ]
+    },
+    "properties": {
+    "road":"Home Road",
+    "place":"Brighton & Hove",
+    "clusterid":4253
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.304596,51.457634 ]
+    },
+    "properties": {
+    "road":"Hill Rise",
+    "place":"Richmond Upon Thames",
+    "clusterid":4254
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.263792,51.749169 ]
+    },
+    "properties": {
+    "road":"Westgate Car Park (-1)",
+    "place":"Oxford",
+    "clusterid":4255
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.776286,50.735207 ]
+    },
+    "properties": {
+    "road":"Millhams St N",
+    "place":"Christchurch",
+    "clusterid":4256
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.932878,50.724516 ]
+    },
+    "properties": {
+    "road":"Car Park",
+    "place":"Lyme Regis",
+    "clusterid":4257
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.294827,51.491174 ]
+    },
+    "properties": {
+    "road":"Sainsbury's Car Park",
+    "place":"Chafford Hundred",
+    "clusterid":4258
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.145271,50.832319 ]
+    },
+    "properties": {
+    "road":"York Grove",
+    "place":"Brighton & Hove",
+    "clusterid":4259
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 1.317563,52.090274 ]
+    },
+    "properties": {
+    "road":"Station Car Park",
+    "place":"Woodbridge",
+    "clusterid":4260
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -5.472589,56.413254 ]
+    },
+    "properties": {
+    "road":"Queens Park Place",
+    "place":"Oban",
+    "clusterid":4261
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.889088,51.315866 ]
+    },
+    "properties": {
+    "road":"Central Car Park",
+    "place":"Faversham",
+    "clusterid":4262
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.505318,51.389331 ]
+    },
+    "properties": {
+    "road":"Cathedral Rochester Car Park",
+    "place":"Rochester",
+    "clusterid":4263
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.359678,51.378202 ]
+    },
+    "properties": {
+    "road":"SouthGate Car Park (-1 & -3)",
+    "place":"Bath",
+    "clusterid":4264
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.021438,51.540319 ]
+    },
+    "properties": {
+    "road":"Roach Road",
+    "place":"Tower Hamlets\n",
+    "clusterid":4265
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.267092,51.505914 ]
+    },
+    "properties": {
+    "road":"Salisbury Street Car Park",
+    "place":"Ealing",
+    "clusterid":4266
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.130016,52.201051 ]
+    },
+    "properties": {
+    "road":"Queen Anne Terrace Car Park (Ground)",
+    "place":"Cambridge",
+    "clusterid":4267
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.449337,55.046513 ]
+    },
+    "properties": {
+    "road":"Playhouse Car Park",
+    "place":"Whitley Bay",
+    "clusterid":4268
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.419997,55.015837 ]
+    },
+    "properties": {
+    "road":"Priors Haven Car Park",
+    "place":"Tynemouth",
+    "clusterid":4269
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.168333,51.495118 ]
+    },
+    "properties": {
+    "road":"Egerton Gardens",
+    "place":"Kensington and Chelsea\n",
+    "clusterid":4270
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.426345,51.588589 ]
+    },
+    "properties": {
+    "road":"Market Place",
+    "place":"Wantage",
+    "clusterid":4271
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.567638,50.721827 ]
+    },
+    "properties": {
+    "road":"Keyhaven Car Park",
+    "place":"Milford on Sea",
+    "clusterid":4272
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.528209,50.68377 ]
+    },
+    "properties": {
+    "road":"Avenue Road Car Park",
+    "place":"Freshwater",
+    "clusterid":4273
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.514332,50.68088 ]
+    },
+    "properties": {
+    "road":"Tesco Car Park",
+    "place":"Freshwater",
+    "clusterid":4274
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.187599,51.492999 ]
+    },
+    "properties": {
+    "road":"Courtfield Gardens",
+    "place":"Kensington and Chelsea\n",
+    "clusterid":4275
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.707614,51.533293 ]
+    },
+    "properties": {
+    "road":"Western Esplanade",
+    "place":"Southend-on-Sea",
+    "clusterid":4276
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.205039,51.515054 ]
+    },
+    "properties": {
+    "road":"Elgin Crescent",
+    "place":"Kensington and Chelsea\n",
+    "clusterid":4277
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.142207,51.497666 ]
+    },
+    "properties": {
+    "road":"Bresseden Place",
+    "place":"City of Westminster",
+    "clusterid":4278
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.419113,51.505929 ]
+    },
+    "properties": {
+    "road":"Station Road",
+    "place":"Hayes",
+    "clusterid":4279
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.753065,52.706293 ]
+    },
+    "properties": {
+    "road":"Belmont",
+    "place":"Shrewsbury",
+    "clusterid":4280
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -4.265471,55.834465 ]
+    },
+    "properties": {
+    "road":"Victoria Road",
+    "place":"Glasgow",
+    "clusterid":4281
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.590564,50.85606 ]
+    },
+    "properties": {
+    "road":"High Street",
+    "place":"Hastings",
+    "clusterid":4282
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.199329,51.478355 ]
+    },
+    "properties": {
+    "road":"Fulham Ct",
+    "place":"Hammersmith and Fulham\n",
+    "clusterid":4283
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.160398,51.499466 ]
+    },
+    "properties": {
+    "road":"Pavilion Road",
+    "place":"Kensington and Chelsea\n",
+    "clusterid":4284
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.469769,51.733114 ]
+    },
+    "properties": {
+    "road":"High Chelmer Car Park",
+    "place":"Chelmsford",
+    "clusterid":4285
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -4.226209,57.481423 ]
+    },
+    "properties": {
+    "road":"Rose Street Car Park",
+    "place":"Inverness",
+    "clusterid":4286
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -4.224281,57.478992 ]
+    },
+    "properties": {
+    "road":"Union Street",
+    "place":"Inverness",
+    "clusterid":4287
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.146593,50.825108 ]
+    },
+    "properties": {
+    "road":"Upper North Street",
+    "place":"Brighton & Hove",
+    "clusterid":4288
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.207507,50.595222 ]
+    },
+    "properties": {
+    "road":"The Grove Car Park",
+    "place":"Ventnor",
+    "clusterid":4289
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.735151,51.339278 ]
+    },
+    "properties": {
+    "road":"Central Avenue Car Park",
+    "place":"Sittingbourne",
+    "clusterid":4290
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.119502,52.2095 ]
+    },
+    "properties": {
+    "road":"Park Street Car Park",
+    "place":"Cambridge",
+    "clusterid":4291
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.989802,50.800356 ]
+    },
+    "properties": {
+    "road":"Westfield Close Car Park",
+    "place":"Wimborne",
+    "clusterid":4292
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 1.315023,51.123557 ]
+    },
+    "properties": {
+    "road":"Car Park",
+    "place":"Dover",
+    "clusterid":4293
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.157012,50.82388 ]
+    },
+    "properties": {
+    "road":"Waterloo Street",
+    "place":"Brighton & Hove",
+    "clusterid":4294
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.204014,51.506659 ]
+    },
+    "properties": {
+    "road":"Holland Park (Permit)",
+    "place":"Kensington and Chelsea\n",
+    "clusterid":4295
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.59381,51.758897 ]
+    },
+    "properties": {
+    "road":"Car Park",
+    "place":"Carterton",
+    "clusterid":4296
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.17658,51.486455 ]
+    },
+    "properties": {
+    "road":"Elm Park Road",
+    "place":"Kensington and Chelsea\n",
+    "clusterid":4297
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.57755,50.857705 ]
+    },
+    "properties": {
+    "road":"Station Approach",
+    "place":"Hastings",
+    "clusterid":4298
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.577943,50.85594 ]
+    },
+    "properties": {
+    "road":"Priory Street",
+    "place":"Hastings",
+    "clusterid":4299
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.576542,50.854411 ]
+    },
+    "properties": {
+    "road":"Carlisle Parade",
+    "place":"Hastings",
+    "clusterid":4300
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.593596,50.85852 ]
+    },
+    "properties": {
+    "road":"Car Park",
+    "place":"Hastings",
+    "clusterid":4301
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.185633,51.494034 ]
+    },
+    "properties": {
+    "road":"Ashburn Gardens",
+    "place":"Kensington and Chelsea",
+    "clusterid":4302
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.192071,51.402892 ]
+    },
+    "properties": {
+    "road":"Abbotsbury Road",
+    "place":"Merton",
+    "clusterid":4303
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.753493,51.881071 ]
+    },
+    "properties": {
+    "road":"Rissington Road Car Park",
+    "place":"Cheltenham",
+    "clusterid":4304
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.574887,50.872014 ]
+    },
+    "properties": {
+    "road":"Village Centre Car Park",
+    "place":"Lyndhurst",
+    "clusterid":4305
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.072928,51.510358 ]
+    },
+    "properties": {
+    "road":"Minories Car Park",
+    "place":"City of London",
+    "clusterid":4306
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.954843,50.651549 ]
+    },
+    "properties": {
+    "road":"Hardys Road",
+    "place":"Studland Bay",
+    "clusterid":4307
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.243454,51.606411 ]
+    },
+    "properties": {
+    "road":"Broadway",
+    "place":"Didcot",
+    "clusterid":4308
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.583936,53.805379 ]
+    },
+    "properties": {
+    "road":"ALDI Car Park",
+    "place":"Leeds",
+    "clusterid":4309
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.305227,51.392292 ]
+    },
+    "properties": {
+    "road":"Surbition Train Station",
+    "place":"Kingston Upon Thames",
+    "clusterid":4310
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.909712,50.706623 ]
+    },
+    "properties": {
+    "road":"Branksome Chine Car Park",
+    "place":"Bournemouth ",
+    "clusterid":4311
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.106132,51.503402 ]
+    },
+    "properties": {
+    "road":"The Cut",
+    "place":"Southwark",
+    "clusterid":4312
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.985379,50.711953 ]
+    },
+    "properties": {
+    "road":"The Quay",
+    "place":"Poole",
+    "clusterid":4313
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.977876,50.717584 ]
+    },
+    "properties": {
+    "road":"Dolphin Centre",
+    "place":"Poole",
+    "clusterid":4314
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -4.258554,55.864128 ]
+    },
+    "properties": {
+    "road":"Bath Street",
+    "place":"Glasgow",
+    "clusterid":4315
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -4.306063,55.878411 ]
+    },
+    "properties": {
+    "road":"Hyndland Road",
+    "place":"Glasgow",
+    "clusterid":4316
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -4.305358,55.879809 ]
+    },
+    "properties": {
+    "road":"Hyndland Road",
+    "place":"Glasgow",
+    "clusterid":4317
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -4.418519,55.846438 ]
+    },
+    "properties": {
+    "road":"Silk Road",
+    "place":"Paisley",
+    "clusterid":4318
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.969764,56.462116 ]
+    },
+    "properties": {
+    "road":"Commercial Street",
+    "place":"Dundee",
+    "clusterid":4319
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.165276,51.495054 ]
+    },
+    "properties": {
+    "road":"Hasker Street (Permit)",
+    "place":"Kensington and Chelsea",
+    "clusterid":4320
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.065015,51.52639 ]
+    },
+    "properties": {
+    "road":"Bethnal Green Road",
+    "place":"Tower Hamlets",
+    "clusterid":4321
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.067429,51.526124 ]
+    },
+    "properties": {
+    "road":"Bethnal Green Road",
+    "place":"Tower Hamlets",
+    "clusterid":4322
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -4.228582,57.480461 ]
+    },
+    "properties": {
+    "road":"Church Street",
+    "place":"Inverness",
+    "clusterid":4323
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -3.317195,57.650977 ]
+    },
+    "properties": {
+    "road":"Car Park",
+    "place":"Elgin",
+    "clusterid":4324
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -3.317287,57.651113 ]
+    },
+    "properties": {
+    "road":"Car Park",
+    "place":"Elgin",
+    "clusterid":4325
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -3.317372,57.651244 ]
+    },
+    "properties": {
+    "road":"Car Park",
+    "place":"Elgin",
+    "clusterid":4326
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -3.31746,57.651376 ]
+    },
+    "properties": {
+    "road":"Car Park",
+    "place":"Elgin",
+    "clusterid":4327
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -3.316203,57.651163 ]
+    },
+    "properties": {
+    "road":"Car Park",
+    "place":"Elgin",
+    "clusterid":4328
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -3.316256,57.651299 ]
+    },
+    "properties": {
+    "road":"Car Park",
+    "place":"Elgin",
+    "clusterid":4329
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -3.316305,57.65145 ]
+    },
+    "properties": {
+    "road":"Car Park",
+    "place":"Elgin",
+    "clusterid":4330
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -3.316391,57.65158 ]
+    },
+    "properties": {
+    "road":"Car Park",
+    "place":"Elgin",
+    "clusterid":4331
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -3.31648,57.651714 ]
+    },
+    "properties": {
+    "road":"Car Park",
+    "place":"Elgin",
+    "clusterid":4332
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.333946,51.229605 ]
+    },
+    "properties": {
+    "road":"South Street Car Park",
+    "place":"Dorking",
+    "clusterid":4333
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.440637,50.710464 ]
+    },
+    "properties": {
+    "road":"Fairfield Car Park",
+    "place":"Dorchester",
+    "clusterid":4334
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.206063,51.500015 ]
+    },
+    "properties": {
+    "road":"Oakwood Court (Permit)",
+    "place":"Kensington and Chelsea",
+    "clusterid":4335
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.172269,51.4842 ]
+    },
+    "properties": {
+    "road":"Paultons Street",
+    "place":"Kensington and Chelsea",
+    "clusterid":4336
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.148386,51.464824 ]
+    },
+    "properties": {
+    "road":"Victoria Rise",
+    "place":"Lambeth",
+    "clusterid":4337
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -4.224817,57.476117 ]
+    },
+    "properties": {
+    "road":"Castle Street",
+    "place":"Inverness",
+    "clusterid":4338
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.143873,51.486384 ]
+    },
+    "properties": {
+    "road":"Churchill Gardens Road ",
+    "place":"City of Westminster\n",
+    "clusterid":4339
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.144597,51.486392 ]
+    },
+    "properties": {
+    "road":"Churchill Gardens Road ",
+    "place":"City of Westminster\n",
+    "clusterid":4340
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.164272,50.728667 ]
+    },
+    "properties": {
+    "road":"Victoria Street Car Park",
+    "place":"Ryde",
+    "clusterid":4341
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.061926,51.490961 ]
+    },
+    "properties": {
+    "road":"Roseberry Street",
+    "place":"Southwark",
+    "clusterid":4342
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.064541,51.496089 ]
+    },
+    "properties": {
+    "road":"Stork's Road",
+    "place":"Southwark",
+    "clusterid":4343
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.143234,51.513886 ]
+    },
+    "properties": {
+    "road":"Hanover Square",
+    "place":"City of Westminster\n",
+    "clusterid":4344
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 1.086637,51.266842 ]
+    },
+    "properties": {
+    "road":"Kent & Canterbury Hospital",
+    "place":"Canterbury",
+    "clusterid":4345
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.523426,54.136385 ]
+    },
+    "properties": {
+    "road":"Market Place",
+    "place":"Ripon",
+    "clusterid":4346
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.256081,51.401367 ]
+    },
+    "properties": {
+    "road":"High Street",
+    "place":"Kingston Upon Thames\n",
+    "clusterid":4347
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.129646,50.819071 ]
+    },
+    "properties": {
+    "road":"Atlingworth Street",
+    "place":"Brighton & Hove",
+    "clusterid":4348
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.485819,52.904137 ]
+    },
+    "properties": {
+    "road":"Frogmore Road Car Park",
+    "place":"Market Drayton",
+    "clusterid":4349
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.484651,52.905225 ]
+    },
+    "properties": {
+    "road":"Queen Street Car Park",
+    "place":"Market Drayton",
+    "clusterid":4350
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.484977,52.906848 ]
+    },
+    "properties": {
+    "road":"Towers Lawn Car Park",
+    "place":"Market Drayton",
+    "clusterid":4351
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.146819,52.9038 ]
+    },
+    "properties": {
+    "road":"Christchurch Way Car Park",
+    "place":"Stone",
+    "clusterid":4352
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.680724,52.967741 ]
+    },
+    "properties": {
+    "road":"Tesco Car Park",
+    "place":"Whitchurch",
+    "clusterid":4353
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.523795,53.069177 ]
+    },
+    "properties": {
+    "road":"Snow Hill Car Park",
+    "place":"Nantwich",
+    "clusterid":4354
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.893477,52.909009 ]
+    },
+    "properties": {
+    "road":"Spar Bridge Car Park",
+    "place":"Ellesmere",
+    "clusterid":4355
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.519521,52.897373 ]
+    },
+    "properties": {
+    "road":"McDonald's",
+    "place":"Market Drayton",
+    "clusterid":4356
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.633221,51.509207 ]
+    },
+    "properties": {
+    "road":"Henbury Leisure Centre",
+    "place":"Bristol",
+    "clusterid":4357
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.214503,51.31974 ]
+    },
+    "properties": {
+    "road":"Trowbridge Station",
+    "place":"Trowbridge",
+    "clusterid":4358
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.717336,51.146589 ]
+    },
+    "properties": {
+    "road":"St Dunstans Car Park",
+    "place":"Glastonbury",
+    "clusterid":4359
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.211952,51.521151 ]
+    },
+    "properties": {
+    "road":"Bonchurch Road (Permit)",
+    "place":"Kensington and Chelsea",
+    "clusterid":4360
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.128764,51.491513 ]
+    },
+    "properties": {
+    "road":"John Islip Street",
+    "place":"City of Westminster",
+    "clusterid":4361
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.120364,52.804827 ]
+    },
+    "properties": {
+    "road":"Victoria Park Car Park",
+    "place":"Stafford",
+    "clusterid":4362
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.205057,51.459177 ]
+    },
+    "properties": {
+    "road":"Schubert Rd",
+    "place":"Wandsworth",
+    "clusterid":4363
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.342257,54.234257 ]
+    },
+    "properties": {
+    "road":"Millgate Car Park",
+    "place":"Thirsk",
+    "clusterid":4364
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.15072,51.470485 ]
+    },
+    "properties": {
+    "road":"Prairie Street",
+    "place":"Wandsworth",
+    "clusterid":4365
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.094167,51.499548 ]
+    },
+    "properties": {
+    "road":"Swan Street",
+    "place":"Southwark",
+    "clusterid":4366
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -4.628713,55.460172 ]
+    },
+    "properties": {
+    "road":"Alloway Street",
+    "place":"Ayr",
+    "clusterid":4367
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.228231,53.012546 ]
+    },
+    "properties": {
+    "road":"Corporation Street",
+    "place":"Newcastle-under-Lyme",
+    "clusterid":4368
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -3.52829,50.725752 ]
+    },
+    "properties": {
+    "road":"Bailey Street",
+    "place":"Exeter",
+    "clusterid":4369
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -3.528132,50.72584 ]
+    },
+    "properties": {
+    "road":"Bailey Street",
+    "place":"Exeter",
+    "clusterid":4370
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.17012,51.483247 ]
+    },
+    "properties": {
+    "road":"Lawrence Street ",
+    "place":"Kensington and Chelsea",
+    "clusterid":4371
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.746762,51.336547 ]
+    },
+    "properties": {
+    "road":"Albert Road",
+    "place":"Camberley",
+    "clusterid":4372
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.135744,51.514566 ]
+    },
+    "properties": {
+    "road":"Berwick Street",
+    "place":"City of Westminster",
+    "clusterid":4373
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.226571,52.193186 ]
+    },
+    "properties": {
+    "road":"Cattle Market Car Park",
+    "place":"Worcester",
+    "clusterid":4374
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.218358,52.192923 ]
+    },
+    "properties": {
+    "road":"Corn Market",
+    "place":"Worcester City",
+    "clusterid":4375
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 1.080719,49.927909 ]
+    },
+    "properties": {
+    "road":"Quai Henri IV",
+    "place":"Dieppe",
+    "clusterid":4376
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 1.077434,49.929208 ]
+    },
+    "properties": {
+    "road":"Trav. Colonel Dollard-Ménard",
+    "place":"Dieppe",
+    "clusterid":4377
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 1.080328,49.92596 ]
+    },
+    "properties": {
+    "road":"Quai Duquesne",
+    "place":"Dieppe",
+    "clusterid":4378
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 1.081116,49.931306 ]
+    },
+    "properties": {
+    "road":"Traverse de la Rade",
+    "place":"Dieppe",
+    "clusterid":4379
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 1.078419,49.922896 ]
+    },
+    "properties": {
+    "road":"Allée François-Mitterrand",
+    "place":"Dieppe",
+    "clusterid":4380
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 1.069933,49.926426 ]
+    },
+    "properties": {
+    "road":"Arcades du Casino",
+    "place":"Dieppe",
+    "clusterid":4381
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 1.070271,49.925906 ]
+    },
+    "properties": {
+    "road":"Rue Alexandre Dumas",
+    "place":"Dieppe",
+    "clusterid":4382
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.354083,50.969486 ]
+    },
+    "properties": {
+    "road":"Leigh Road",
+    "place":"Eastleigh",
+    "clusterid":4383
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.112833,50.815769 ]
+    },
+    "properties": {
+    "road":"Lewes Crescent",
+    "place":"Brighton & Hove",
+    "clusterid":4384
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.127964,51.438831 ]
+    },
+    "properties": {
+    "road":"Blairderry Road",
+    "place":"Lambeth",
+    "clusterid":4385
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.432653,53.84344 ]
+    },
+    "properties": {
+    "road":"Saturday Market",
+    "place":"Beverley",
+    "clusterid":4386
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -4.14615,50.371303 ]
+    },
+    "properties": {
+    "road":"New George Street",
+    "place":"Plymouth",
+    "clusterid":4387
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.213127,51.520014 ]
+    },
+    "properties": {
+    "road":"Norburn Street",
+    "place":"Kensington and Chelsea",
+    "clusterid":4388
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.062187,51.516877 ]
+    },
+    "properties": {
+    "road":"Newark Street",
+    "place":"Tower Hamlets",
+    "clusterid":4389
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.074042,51.556756 ]
+    },
+    "properties": {
+    "road":"Amhurst Road",
+    "place":"Hackney",
+    "clusterid":4390
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.070382,51.513626 ]
+    },
+    "properties": {
+    "road":"Leman Street",
+    "place":"Tower Hamlets",
+    "clusterid":4391
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.128814,51.434758 ]
+    },
+    "properties": {
+    "road":"Norfolk House Road",
+    "place":"Lambeth",
+    "clusterid":4392
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.133794,50.839013 ]
+    },
+    "properties": {
+    "road":"Rugby Road",
+    "place":"Brighton & Hove",
+    "clusterid":4393
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.084702,51.462554 ]
+    },
+    "properties": {
+    "road":"Sainsbury's Car Park",
+    "place":"Southwark",
+    "clusterid":4394
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.15288,51.476501 ]
+    },
+    "properties": {
+    "road":"Prince of Wales Drive",
+    "place":"Wandsworth",
+    "clusterid":4395
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.975839,53.404695 ]
+    },
+    "properties": {
+    "road":"Mount Pleasant Car Park",
+    "place":"Liverpool",
+    "clusterid":4396
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.197158,51.490576 ]
+    },
+    "properties": {
+    "road":"Philbeach Gardens",
+    "place":"Kensington and Chelsea",
+    "clusterid":4397
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.143116,50.83766 ]
+    },
+    "properties": {
+    "road":"The Ride",
+    "place":"Brighton & Hove",
+    "clusterid":4398
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.145239,50.842519 ]
+    },
+    "properties": {
+    "road":"The Ride",
+    "place":"Brighton & Hove",
+    "clusterid":4399
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.14554,50.843812 ]
+    },
+    "properties": {
+    "road":"Preston Park Avenue",
+    "place":"Brighton & Hove",
+    "clusterid":4400
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.144969,50.842574 ]
+    },
+    "properties": {
+    "road":"Preston Park Avenue",
+    "place":"Brighton & Hove",
+    "clusterid":4401
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.14385,50.840184 ]
+    },
+    "properties": {
+    "road":"Preston Park Avenue",
+    "place":"Brighton & Hove",
+    "clusterid":4402
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.142766,50.836927 ]
+    },
+    "properties": {
+    "road":"Preston Park Avenue",
+    "place":"Brighton & Hove",
+    "clusterid":4403
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.140409,50.837989 ]
+    },
+    "properties": {
+    "road":"Florence Road",
+    "place":"Brighton & Hove",
+    "clusterid":4404
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.996001,51.352797 ]
+    },
+    "properties": {
+    "road":"The Market Place",
+    "place":"Devizes",
+    "clusterid":4405
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.246826,52.572751 ]
+    },
+    "properties": {
+    "road":"Priestgate",
+    "place":"Peterborough",
+    "clusterid":4406
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 151.206048,-33.85654 ]
+    },
+    "properties": {
+    "road":"Hickson Road",
+    "place":"Sydney",
+    "clusterid":4407
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 151.209,-33.855609 ]
+    },
+    "properties": {
+    "road":"Hickson Road",
+    "place":"Sydney",
+    "clusterid":4408
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.145241,51.454488 ]
+    },
+    "properties": {
+    "road":"Lynette Avenue",
+    "place":"Lambeth",
+    "clusterid":4409
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.715758,52.246256 ]
+    },
+    "properties": {
+    "road":"Looms Lane",
+    "place":"Bury Saint Edmunds",
+    "clusterid":4410
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.183924,50.832576 ]
+    },
+    "properties": {
+    "road":"Rutland Gardens",
+    "place":"Brighton & Hove",
+    "clusterid":4411
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.184968,50.82959 ]
+    },
+    "properties": {
+    "road":"Sackville Gardens",
+    "place":"Brighton & Hove",
+    "clusterid":4412
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 1.346661,51.958608 ]
+    },
+    "properties": {
+    "road":"Undercliff Car Park",
+    "place":"Felixstowe",
+    "clusterid":4413
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 1.3471,51.958886 ]
+    },
+    "properties": {
+    "road":"Convalescent Hill Car Park",
+    "place":"Felixstowe",
+    "clusterid":4414
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 1.159659,52.056369 ]
+    },
+    "properties": {
+    "road":"Upper Orwell Street",
+    "place":"Ipswich",
+    "clusterid":4415
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 1.157935,52.055788 ]
+    },
+    "properties": {
+    "road":"Tacket Street",
+    "place":"Ipswich",
+    "clusterid":4416
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.660888,52.937862 ]
+    },
+    "properties": {
+    "road":"Prees Heath",
+    "place":"Whitchurch",
+    "clusterid":4417
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.419959,52.535885 ]
+    },
+    "properties": {
+    "road":"High Street",
+    "place":"Bridgnorth",
+    "clusterid":4418
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.437773,53.094644 ]
+    },
+    "properties": {
+    "road":"Tesco Car Park",
+    "place":"Crewe",
+    "clusterid":4419
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.488146,52.908696 ]
+    },
+    "properties": {
+    "road":"Morrison's Car Park",
+    "place":"Market Drayton",
+    "clusterid":4420
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.11429,52.805328 ]
+    },
+    "properties": {
+    "road":"South Walls",
+    "place":"Stafford",
+    "clusterid":4421
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.165703,51.240951 ]
+    },
+    "properties": {
+    "road":"Redhill Train Station",
+    "place":"Redhill",
+    "clusterid":4422
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.017718,50.874927 ]
+    },
+    "properties": {
+    "road":"Phoenix Causeway Car Park",
+    "place":"Lewes",
+    "clusterid":4423
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.304565,51.5128 ]
+    },
+    "properties": {
+    "road":"High Street",
+    "place":"Ealing",
+    "clusterid":4424
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.8992597,52.48320604 ]
+    },
+    "properties": {
+    "road":"Snow Hill Station Car Park - Level 1A",
+    "place":"Birmingham",
+    "clusterid":4425
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.135876,50.841972 ]
+    },
+    "properties": {
+    "road":"Edburton Avenue",
+    "place":"Brighton & Hove",
+    "clusterid":4426
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.809436,51.816222 ]
+    },
+    "properties": {
+    "road":"Exchange Street Car Park",
+    "place":"Aylesbury                ",
+    "clusterid":4427
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.912984,51.141338 ]
+    },
+    "properties": {
+    "road":"William Harvey Hospital Car Park",
+    "place":"Ashford",
+    "clusterid":4428
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.168782,51.463927 ]
+    },
+    "properties": {
+    "road":"Parking lot",
+    "place":"Wandsworth",
+    "clusterid":4429
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.018805,51.50289 ]
+    },
+    "properties": {
+    "road":"Bank Street",
+    "place":"Tower Hamlets",
+    "clusterid":4430
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.027731,51.525042 ]
+    },
+    "properties": {
+    "road":"Esk House",
+    "place":"Tower Hamlets",
+    "clusterid":4431
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.133692,50.837685 ]
+    },
+    "properties": {
+    "road":"Springfield Road",
+    "place":"Brighton & Hove",
+    "clusterid":4432
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.140373,50.83698 ]
+    },
+    "properties": {
+    "road":"Beaconsfield Road",
+    "place":"Brighton & Hove",
+    "clusterid":4433
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.139921,50.836197 ]
+    },
+    "properties": {
+    "road":"Beaconsfield Road",
+    "place":"Brighton & Hove",
+    "clusterid":4434
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.139747,50.83682 ]
+    },
+    "properties": {
+    "road":"Springfield Road",
+    "place":"Brighton & Hove",
+    "clusterid":4435
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.204971,51.501625 ]
+    },
+    "properties": {
+    "road":"Holland Park Car Park",
+    "place":"Kensington and Chelsea",
+    "clusterid":4436
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 11.935632,46.795537 ]
+    },
+    "properties": {
+    "road":"Bastioni",
+    "place":"Brunico",
+    "clusterid":4437
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 12.282688,46.732276 ]
+    },
+    "properties": {
+    "road":"Mercato Vecchio",
+    "place":"San Candido",
+    "clusterid":4438
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.189518,50.830289 ]
+    },
+    "properties": {
+    "road":"Langdale Gardens",
+    "place":"Brighton & Hove",
+    "clusterid":4439
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.219076,51.52213 ]
+    },
+    "properties": {
+    "road":"St. Mark's Road",
+    "place":"Kensington and Chelsea",
+    "clusterid":4440
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.213251,51.508077 ]
+    },
+    "properties": {
+    "road":"St. James's Gardens",
+    "place":"Kensington and Chelsea",
+    "clusterid":4441
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.276877,51.948654 ]
+    },
+    "properties": {
+    "road":"Portmill West",
+    "place":"Hitchin",
+    "clusterid":4442
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.182905,51.575508 ]
+    },
+    "properties": {
+    "road":"Havana Close",
+    "place":"Romford",
+    "clusterid":4443
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.112315,51.520793 ]
+    },
+    "properties": {
+    "road":"Portpool Lane",
+    "place":"Camden",
+    "clusterid":4444
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.153868,51.55222 ]
+    },
+    "properties": {
+    "road":"Wellesley Road",
+    "place":"Camden                                                                                                        ",
+    "clusterid":4445
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 1.381267,51.389124 ]
+    },
+    "properties": {
+    "road":"Market Street Car Park",
+    "place":"Margate",
+    "clusterid":4446
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.103704,51.525902 ]
+    },
+    "properties": {
+    "road":"Percival Street",
+    "place":"Islington",
+    "clusterid":4447
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.149854,50.836499 ]
+    },
+    "properties": {
+    "road":"Exeter street ",
+    "place":"Brighton & Hove",
+    "clusterid":4448
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.149282,50.836738 ]
+    },
+    "properties": {
+    "road":"Coventry Street",
+    "place":"Brighton & Hove",
+    "clusterid":4449
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.245211,51.862142 ]
+    },
+    "properties": {
+    "road":"St Michaels Square ",
+    "place":"Gloucester",
+    "clusterid":4450
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 1.153123,51.78758 ]
+    },
+    "properties": {
+    "road":"Agate Road Car Park",
+    "place":"Clacton-on-Sea",
+    "clusterid":4451
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 10.762432,59.922202 ]
+    },
+    "properties": {
+    "road":"Sofienberggata",
+    "place":"Oslo",
+    "clusterid":4452
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.77261,52.033966 ]
+    },
+    "properties": {
+    "road":"Station Access",
+    "place":"Milton Keynes",
+    "clusterid":4453
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.266813,52.391363 ]
+    },
+    "properties": {
+    "road":"Ely Station Car Park",
+    "place":"Ely",
+    "clusterid":4454
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.259305,52.396813 ]
+    },
+    "properties": {
+    "road":"Barton Road Car Park",
+    "place":"Ely",
+    "clusterid":4455
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.482591,53.553033 ]
+    },
+    "properties": {
+    "road":"Grahams Orchard Car Park",
+    "place":"Barnsley",
+    "clusterid":4456
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.290678,50.765866 ]
+    },
+    "properties": {
+    "road":"Grand Parade",
+    "place":"Eastbourne",
+    "clusterid":4457
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -3.941868,56.117876 ]
+    },
+    "properties": {
+    "road":"Albert Place",
+    "place":"Stirling",
+    "clusterid":4458
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -3.937073,56.116221 ]
+    },
+    "properties": {
+    "road":"Port Street",
+    "place":"Stirling",
+    "clusterid":4459
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.59348,53.391557 ]
+    },
+    "properties": {
+    "road":"Winwick Street",
+    "place":"Warrington",
+    "clusterid":4460
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.597253,53.410466 ]
+    },
+    "properties": {
+    "road":"JunctionNINE Retail Park",
+    "place":"Warrington",
+    "clusterid":4461
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.598556,53.41223 ]
+    },
+    "properties": {
+    "road":"JunctionNINE Retail Park",
+    "place":"Warrington",
+    "clusterid":4462
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.304693,51.460077 ]
+    },
+    "properties": {
+    "road":"Victoria Place",
+    "place":"Richmond Upon Thames",
+    "clusterid":4463
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.026929,51.515309 ]
+    },
+    "properties": {
+    "road":"Thomas Road",
+    "place":"Tower Hamlets",
+    "clusterid":4464
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -3.569171,50.435545 ]
+    },
+    "properties": {
+    "road":"Palace Avenue",
+    "place":"Paignton",
+    "clusterid":4465
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -3.559273,50.435188 ]
+    },
+    "properties": {
+    "road":"Eastern Esplanade",
+    "place":"Paignton",
+    "clusterid":4466
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -3.537225,50.462286 ]
+    },
+    "properties": {
+    "road":"Torbay Road",
+    "place":"Torquay",
+    "clusterid":4467
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -3.537297,50.462125 ]
+    },
+    "properties": {
+    "road":"Torbay Road",
+    "place":"Torquay",
+    "clusterid":4468
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -3.5326,50.46287 ]
+    },
+    "properties": {
+    "road":"Torbay Road",
+    "place":"Torquay",
+    "clusterid":4469
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -3.528779,50.465371 ]
+    },
+    "properties": {
+    "road":"Abbey Road",
+    "place":"Torquay",
+    "clusterid":4470
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.193592,51.364933 ]
+    },
+    "properties": {
+    "road":"Lodge Place",
+    "place":"Sutton",
+    "clusterid":4471
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.009854,51.555648 ]
+    },
+    "properties": {
+    "road":"Retail Park Car Park",
+    "place":"Walthamstow",
+    "clusterid":4472
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.124655,50.819473 ]
+    },
+    "properties": {
+    "road":"St George's Terrace",
+    "place":"Brighton & Hove",
+    "clusterid":4473
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.133176,50.826766 ]
+    },
+    "properties": {
+    "road":"Richmond Parade",
+    "place":"Brighton & Hove",
+    "clusterid":4474
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.144441,51.443838 ]
+    },
+    "properties": {
+    "road":"Hydethorpe Road",
+    "place":"Lambeth",
+    "clusterid":4475
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.995983,51.025137 ]
+    },
+    "properties": {
+    "road":"Central Car Park",
+    "place":"Dymchurch",
+    "clusterid":4476
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 1.180727,51.080759 ]
+    },
+    "properties": {
+    "road":"Shellons Street Car Park",
+    "place":"Folkestone",
+    "clusterid":4477
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.712469,51.534749 ]
+    },
+    "properties": {
+    "road":"Royal Mews Car Park",
+    "place":"Southend-on-Sea",
+    "clusterid":4478
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.714296,51.537167 ]
+    },
+    "properties": {
+    "road":"Pitmans Close",
+    "place":"Southend-on-Sea",
+    "clusterid":4479
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.195363,51.488081 ]
+    },
+    "properties": {
+    "road":"Eardley Crescent",
+    "place":"Kensington and Chelsea",
+    "clusterid":4480
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.481862,52.904768 ]
+    },
+    "properties": {
+    "road":"ASDA Car Park",
+    "place":"Market Drayton",
+    "clusterid":4481
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.711569,52.0556 ]
+    },
+    "properties": {
+    "road":"Gaol Street Car Park",
+    "place":"Hereford",
+    "clusterid":4482
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 1.309319,51.126714 ]
+    },
+    "properties": {
+    "road":"Norman Street Car Park",
+    "place":"Dover",
+    "clusterid":4483
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.443531,53.097441 ]
+    },
+    "properties": {
+    "road":"Delamere Street",
+    "place":"Crewe",
+    "clusterid":4484
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.893718,52.234621 ]
+    },
+    "properties": {
+    "road":"St John's Car Park (Floor 2)",
+    "place":"Northampton",
+    "clusterid":4485
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.894107,52.239764 ]
+    },
+    "properties": {
+    "road":"Grosvenor Multi-Storey",
+    "place":"Northampton",
+    "clusterid":4486
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.9675,56.460353 ]
+    },
+    "properties": {
+    "road":"Exchange Street",
+    "place":"Dundee",
+    "clusterid":4487
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -4.062216,51.080105 ]
+    },
+    "properties": {
+    "road":"Cattle Market Car Park",
+    "place":"Barnstaple",
+    "clusterid":4488
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -4.056723,51.080163 ]
+    },
+    "properties": {
+    "road":"Mallets Lane",
+    "place":"Barnstaple",
+    "clusterid":4489
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -4.060358,51.073527 ]
+    },
+    "properties": {
+    "road":"Tesco Car Park",
+    "place":"Barnstaple",
+    "clusterid":4490
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -4.236554,51.04265 ]
+    },
+    "properties": {
+    "road":"Slipway Car Park",
+    "place":"Westward ho!",
+    "clusterid":4491
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.673812,53.212434 ]
+    },
+    "properties": {
+    "road":"Granby Road",
+    "place":"Bakewell",
+    "clusterid":4492
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.497741,50.988453 ]
+    },
+    "properties": {
+    "road":"Broadwater Road Parking",
+    "place":"Romsey",
+    "clusterid":4493
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.612218,51.707283 ]
+    },
+    "properties": {
+    "road":"Sainsbury's Car Park",
+    "place":"Chesham",
+    "clusterid":4494
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.171497,51.534129 ]
+    },
+    "properties": {
+    "road":"St. Ann's Terrace",
+    "place":"City of Westminster",
+    "clusterid":4495
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.199545,51.492085 ]
+    },
+    "properties": {
+    "road":"Philbeach Gardens",
+    "place":"Kensington and Chelsea",
+    "clusterid":4496
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.021585,51.50555 ]
+    },
+    "properties": {
+    "road":"N Colonnade",
+    "place":"Tower Hamlets",
+    "clusterid":4497
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.099278,57.142508 ]
+    },
+    "properties": {
+    "road":"College Street Car Park",
+    "place":"Aberdeen",
+    "clusterid":4498
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.20584,57.19975 ]
+    },
+    "properties": {
+    "road":"Airport Short Stay Car Park",
+    "place":"Aberdeen",
+    "clusterid":4499
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.171542,53.027302 ]
+    },
+    "properties": {
+    "road":"Huntbach Street Car Park",
+    "place":"Stoke-on-Trent",
+    "clusterid":4500
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.154722,50.827252 ]
+    },
+    "properties": {
+    "road":"York Avenue",
+    "place":"Brighton & Hove",
+    "clusterid":4501
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.136305,50.839341 ]
+    },
+    "properties": {
+    "road":"Southdown Avenue",
+    "place":"Brighton & Hove",
+    "clusterid":4502
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 1.151678,52.05658 ]
+    },
+    "properties": {
+    "road":"Princes Street",
+    "place":"Ipswich",
+    "clusterid":4503
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.531691,52.289391 ]
+    },
+    "properties": {
+    "road":"Rosefield Street Car Park",
+    "place":"Leamington Spa",
+    "clusterid":4504
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.531162,52.283571 ]
+    },
+    "properties": {
+    "road":"Court Street Car Park",
+    "place":"Leamington Spa",
+    "clusterid":4505
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.537528,52.289058 ]
+    },
+    "properties": {
+    "road":"St. Peter's Multi-Storey Car Park",
+    "place":"Leamington Spa",
+    "clusterid":4506
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -1.533935,52.292638 ]
+    },
+    "properties": {
+    "road":"Chandos Street Car Park",
+    "place":"Leamington Spa",
+    "clusterid":4507
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 1.146327,52.050075 ]
+    },
+    "properties": {
+    "road":"Station Yard",
+    "place":"Ipswich",
+    "clusterid":4508
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 1.142523,52.052311 ]
+    },
+    "properties": {
+    "road":"West End Road Car Park",
+    "place":"Ipswich",
+    "clusterid":4509
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 1.158643,52.057922 ]
+    },
+    "properties": {
+    "road":"Old Foundry Road",
+    "place":"Ipswich",
+    "clusterid":4510
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.138421,50.81935 ]
+    },
+    "properties": {
+    "road":"Grand Junction Road",
+    "place":"Brighton & Hove",
+    "clusterid":4511
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.203776,51.532429 ]
+    },
+    "properties": {
+    "road":"Ashmore Road",
+    "place":"City of Westminster",
+    "clusterid":4512
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -2.966958,56.464177 ]
+    },
+    "properties": {
+    "road":"Cowgate",
+    "place":"Dundee",
+    "clusterid":4513
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.191598,51.550845 ]
+    },
+    "properties": {
+    "road":"Inglewood Road",
+    "place":"Camden",
+    "clusterid":4514
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.139203,51.468708 ]
+    },
+    "properties": {
+    "road":"Netherford Road",
+    "place":"Lambeth",
+    "clusterid":4515
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.057754,51.540046 ]
+    },
+    "properties": {
+    "road":"Mentmore Terrace",
+    "place":"Hackney",
+    "clusterid":4516
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.152699,51.510647 ]
+    },
+    "properties": {
+    "road":"Upper Grosvenor Street",
+    "place":"City of Westminster",
+    "clusterid":4517
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.164848,51.551445 ]
+    },
+    "properties": {
+    "road":"Aspern Grove Parking lot",
+    "place":"Camden",
+    "clusterid":4518
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.207791,51.524205 ]
+    },
+    "properties": {
+    "road":"Adair Road",
+    "place":"Kensington and Chelsea",
+    "clusterid":4519
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.216824,51.523703 ]
+    },
+    "properties": {
+    "road":"Exmoor Street",
+    "place":"Kensington and Chelsea",
+    "clusterid":4520
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.203309,51.521247 ]
+    },
+    "properties": {
+    "road":"Acklam Road",
+    "place":"Kensington and Chelsea",
+    "clusterid":4521
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.213049,51.513213 ]
+    },
+    "properties": {
+    "road":"Bomore Road",
+    "place":"Kensington and Chelsea",
+    "clusterid":4522
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.207115,51.507758 ]
+    },
+    "properties": {
+    "road":"Ladbroke Road",
+    "place":"Kensington and Chelsea",
+    "clusterid":4523
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.196217,51.496061 ]
+    },
+    "properties": {
+    "road":"Stratford Road",
+    "place":"Kensington and Chelsea",
+    "clusterid":4524
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.179656,51.488765 ]
+    },
+    "properties": {
+    "road":"Evelyn Gardens",
+    "place":"Kensington and Chelsea",
+    "clusterid":4525
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.080878,51.588704 ]
+    },
+    "properties": {
+    "road":"High Street",
+    "place":"Redbridge",
+    "clusterid":4526
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.080418,51.588647 ]
+    },
+    "properties": {
+    "road":"Mossford Green",
+    "place":"Redbridge",
+    "clusterid":4527
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.066477,51.575121 ]
+    },
+    "properties": {
+    "road":"Cranbrook Road",
+    "place":"Redbridge",
+    "clusterid":4528
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.068491,51.561972 ]
+    },
+    "properties": {
+    "road":"Cranbrook Road",
+    "place":"Redbridge",
+    "clusterid":4529
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 0.069751,51.561756 ]
+    },
+    "properties": {
+    "road":"Wellesley Road",
+    "place":"Redbridge",
+    "clusterid":4530
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.068039,51.530544 ]
+    },
+    "properties": {
+    "road":"Ropley Street",
+    "place":"Tower Hamlets",
+    "clusterid":4531
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.030571,51.529821 ]
+    },
+    "properties": {
+    "road":"Tredegar Rd",
+    "place":"Tower Hamlets",
+    "clusterid":4532
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.037835,51.529104 ]
+    },
+    "properties": {
+    "road":"Arbery Road",
+    "place":"Tower Hamlets",
+    "clusterid":4533
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.053054,51.523289 ]
+    },
+    "properties": {
+    "road":"Malcolm Road",
+    "place":"Tower Hamlets",
+    "clusterid":4534
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.071768,51.519479 ]
+    },
+    "properties": {
+    "road":"Brick Lane",
+    "place":"Tower Hamlets",
+    "clusterid":4535
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.039573,51.515305 ]
+    },
+    "properties": {
+    "road":"Barnes Street",
+    "place":"Tower Hamlets",
+    "clusterid":4536
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.050306,51.51162 ]
+    },
+    "properties": {
+    "road":"Hardinge Street",
+    "place":"Tower Hamlets",
+    "clusterid":4537
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -0.05503,51.511589 ]
+    },
+    "properties": {
+    "road":"Shadwell Gardens",
+    "place":"Tower Hamlets",
+    "clusterid":4538
     }
   }
 ]
